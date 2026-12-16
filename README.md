@@ -1,35 +1,27 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Juan Diego Carpeta Banner" />
+<img src="./assets/banner.svg" width="100%" alt="Juan Diego Carpeta" />
 
 <br/>
 
-<code>&gt; backend &amp; frontend · bases de datos · desarrollo de software</code>
+**Backend · Frontend · Bases de Datos** — *Bucaramanga, Colombia*
+
+<br/>
+
+<a href="https://github.com/JuanCarpeta">
+  <img src="https://img.shields.io/badge/GitHub-JuanCarpeta-090d16?style=for-the-badge&logo=github&logoColor=60a5fa" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=JuanCarpeta&label=Visitas&color=1d4ed8&style=for-the-badge" />
 
 <br/><br/>
 
-<a href="https://github.com/JuanCarpeta">
-  <img src="https://img.shields.io/badge/GITHUB-JUANCARPETA-0d1117?style=flat-square&logo=github&logoColor=58a6ff" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=JuanCarpeta&label=VISITORS&color=2563eb&style=flat-square" />
+### Enfoque principal
 
-<br/>
-<sub>· ◈ ·</sub>
-
-### ✦ sys.identity ✦
-
-<img src="./assets/sys-identity.svg" width="100%" alt="System Identity" />
+<img src="./assets/pillars.svg" width="100%" alt="Enfoque Principal" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/BACKEND-0d1117?style=flat-square&logo=go&logoColor=58a6ff" />
-<img src="https://img.shields.io/badge/FRONTEND-0d1117?style=flat-square&logo=angular&logoColor=58a6ff" />
-<img src="https://img.shields.io/badge/DATABASES-0d1117?style=flat-square&logo=postgresql&logoColor=58a6ff" />
-
-<br/>
-<sub>· ◈ ·</sub>
-
-### ◈ active directives
+### Proyectos destacados
 
 <table>
   <tr>
@@ -46,15 +38,14 @@
   </tr>
 </table>
 
-<sub>· ◈ ·</sub>
+<br/>
 
-### arsenal
+### Stack y herramientas
 
-<img src="./assets/arsenal.svg" width="100%" alt="Arsenal Tecnológico" />
+<img src="./assets/stack.svg" width="100%" alt="Stack y herramientas" />
 
 <br/>
-<sub>· ◈ ·</sub>
 
-<img src="./assets/footer.svg" width="100%" alt="Terminal Footer" />
+<img src="./assets/footer.svg" width="100%" alt="Cierre" />
 
 </div>
