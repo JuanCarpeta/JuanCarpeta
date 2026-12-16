@@ -55,9 +55,6 @@
 <br/>
 <sub>· ◈ ·</sub>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JuanCarpeta&bg_color=090d16&color=58a6ff&line=2563eb&point=93c5fd&area=true&hide_border=true&custom_title=activity%20telemetry" width="100%" />
-
-<br/>
-<sub><code>CODE · LEARN · BUILD · REPEAT</code></sub>
+<img src="./assets/footer.svg" width="100%" alt="Terminal Footer" />
 
 </div>
