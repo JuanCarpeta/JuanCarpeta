@@ -42,7 +42,28 @@
 
 ### Stack y herramientas
 
-<img src="./assets/stack.svg" width="100%" alt="Stack y herramientas" />
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Lenguajes y Backend</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=go,java,python,js,ts&theme=dark" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>Frontend y Web</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=html,css,angular&theme=dark" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Bases de Datos</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=postgres,sqlite&theme=dark" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>Herramientas y Entorno</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux&theme=dark" />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
